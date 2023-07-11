@@ -60,7 +60,7 @@ This feature document outlines the key features of the millio one project. The p
     - There should be a "Evening Check in" button at the home route under daily reflections (see wireframe).
     - Upon clicking the button, the user should be navigated to a blank multi page form to gather the data for a new check in (see wireframe).
     - The first page should include: a heading of "How well did you sleep today?" if it's a morning check in and "How well rested did you feel today", and inputs to select how well rested/sleep you felt (see wireframe)
-    - The second page should include: a heading of "How would you motivated are you?"/ "How stressful was your day?", and a selection of radio inputs to check the description of how they are feeling
+    - The second page should include: a heading of "How motivated are you feeling?"/ "How stressful was your day?", and a selection of radio inputs to check the description of how they are feeling
     - The third page should include: a heading of "What's your main focus for today?"/ "How productive did you feel today?" and some input radio/ check boxes for the user to choose
     - The fourth page for morning reflection should include: a heading of a random prompt relative to their choice of focus for the day/ , and a text area for the user to write the reason why or any notes
     - the fourth page for evening reflection should include: a heading of "How would you describe how you're feeling today?" and a selection of mood descriptors to pick from
