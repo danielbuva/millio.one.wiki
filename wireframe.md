@@ -1,0 +1,40 @@
+###Styling choices
+  - font family: Visuelt Pro
+  - Colors used:
+    - #D2D2D2
+    - #121212
+    - #000000
+    - #ffffff
+    - #707070
+
+## Landing/ onboarding page 1
+![landing-page-1](https://github.com/danielbuva/millio.one/assets/70713396/e8dbbc6a-4dd8-4fbf-8ea9-e557bf4d97e4)
+
+## Landing/ onboarding/ sign-up page 2
+![landing-page-2](https://github.com/danielbuva/millio.one/assets/70713396/aa73a810-8504-49a4-8973-75e5d877404a)
+
+## Landing/ onboarding/ sign-up page 3
+![landing-page-3](https://github.com/danielbuva/millio.one/assets/70713396/765fe1ca-c157-4de6-9b6f-9802eb7b4bcc)
+
+## Landing/ onboarding/ sign-up page 4
+![landing-page-4](https://github.com/danielbuva/millio.one/assets/70713396/c556dadd-1bc1-4dcd-8f8f-131a2f378830)
+
+## Login page
+![login-page](https://github.com/danielbuva/millio.one/assets/70713396/db0cb112-2609-4a76-8a9c-ba57e885423a)
+
+## Home page
+![home-page](https://github.com/danielbuva/millio.one/assets/70713396/f0bfd3f3-7c4d-433b-943f-ad3ec49f3b10)
+
+## Journey page
+![journey-page](https://github.com/danielbuva/millio.one/assets/70713396/8259a049-4994-4407-8cf9-c83662ca8ce3)
+
+## Entry detail page
+![entry-details-page](https://github.com/danielbuva/millio.one/assets/70713396/252104f6-db50-4cd8-8f42-2a3101f47f84)
+
+## Create Morning Reflection From page 1
+![new-mornning-reflection-page-1](https://github.com/danielbuva/millio.one/assets/70713396/094c4d50-77c3-4900-b1c9-fa19287ff7c1)
+
+## Create Morning Reflection From page 2
+![new-mornning-reflection-page-2](https://github.com/danielbuva/millio.one/assets/70713396/ffd62f96-7f4c-42df-881a-43fa5fa77bbb)
+
+
