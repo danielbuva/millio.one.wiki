@@ -1,8 +1,6 @@
 This feature document outlines the key features of the millio one project. The project aims to create functionality similar to a journaling application. It focuses on providing two Minimum Viable Product (MVP) features for managing journal check ins and mood check ins.
 
-## MVP Features
-
-1. **User Authentication and Authorization**
+## 0. **User Authentication and Authorization**
 
 - Description: Implement a secure user authentication and authorization system.
 - Feature: Log in
@@ -47,7 +45,7 @@ This feature document outlines the key features of the millio one project. The p
     - The new user account form should show placeholders or labels and input boxes for: "First Name", "Last Name", "Email", "Username", "Password", and "Confirm Password".
     - after a successful sign-up is completed, the user is navigated to the home page
 
-2. **Check Ins CRUD**
+## 1. **Check Ins CRUD**
 
 - Description: Allow users to create, read, update, and delete check ins.
 - Feature: Create a New Check in
@@ -113,7 +111,7 @@ Each prompt from the entry and answers to the prompts
     - Clicking "Delete" on one of the check in detail page more dropdown menu opens a confirmation modal popup that should contain: a prompt: "Are you sure you want to delete this <type> check in?", a button: "delete" in red, and another button: "cancel" in black/white
     - After a check in is deleted, it should be removed from the entry list in the journey page. No refresh should be necessary
 
-3. **Mood CRUD**
+## 2. **Mood CRUD**
 
 - Description: Provide users the ability to read, create, update, and delete Mood entries.
 
