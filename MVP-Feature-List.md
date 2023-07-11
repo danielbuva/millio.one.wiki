@@ -17,8 +17,8 @@
   - users can edit and delete their own check ins.
   - users can view their own check ins.
 
-## 3. AWS Implementation
-  - When submitting a check in, users can upload image files of approved file extensions in their entries.
-
-## 4. Filter
-  - users can filter their entries to view specific types
+## 3. Bonus Features
+  - AWS Implementation
+    - When submitting a check in, users can upload image files of approved file extensions in their entries.
+  - Filters
+    - users can filter their entries to view specific types
