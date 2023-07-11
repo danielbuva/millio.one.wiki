@@ -37,4 +37,13 @@
 ## Create Morning Reflection From page 2
 ![new-mornning-reflection-page-2](https://github.com/danielbuva/millio.one/assets/70713396/ffd62f96-7f4c-42df-881a-43fa5fa77bbb)
 
+## Create Morning Reflection From page 3
+![new-mornning-reflection-page-3](https://github.com/danielbuva/millio.one/assets/70713396/af87bdef-8960-45c5-bb2a-1adbae754147)
+
+## Create Morning Reflection From page 4
+![new-morning-reflection-page-4](https://github.com/danielbuva/millio.one/assets/70713396/bfc7ac51-d4f5-4d2c-9a33-b73b5f3141a8)
+
+## Create Morning Reflection From page 5
+![new-mornning-reflection-page-5](https://github.com/danielbuva/millio.one/assets/70713396/4dff1669-2877-4e4c-be80-d4a1ea4b2814)
+
 
