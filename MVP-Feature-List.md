@@ -7,25 +7,23 @@
   - Logged in users are directed to their home feed where posts made by other users are shown.
   - Logged out users are directed to a splash page.
 
-## 1. Hosting on Render
-
-## 2. Morning Reflections
+## 1. Morning Reflections
   - users can create a morning check in
   - users can edit and delete their own reflections.
   - users can view their own reflections.
 
-## 3. Evening Reflections
+## 2. Evening Reflections
   - users can create an evening check in
   - users can edit and delete their own reflections.
   - users can view their own reflections.
 
-## 4. Mood Check ins
+## 3. Mood Check ins
   - users can create an mood check in
   - users can edit and delete their own check ins.
   - users can view their own check ins.
 
-## 5. AWS Implementation
+## 4. AWS Implementation
   - When submitting a check in, users can upload image files of approved file extensions in their entries.
 
-## 6. Filter
+## 5. Filter
   - users can filter their entries to view specific types
