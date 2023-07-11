@@ -89,3 +89,4 @@
 ## Create Mood Check in Form page 7
 ![new-mood-6](https://github.com/danielbuva/millio.one/assets/70713396/c25991de-ee73-4502-9427-3f692b682257)
 
+going to add pagination indicator at the top of each form page, I forgot please don't make me redo all wireframes :(
