@@ -1,6 +1,6 @@
 ###Styling choices
   - font family: Visuelt Pro
-  - Colors used:
+  - colors used:
     - #D2D2D2
     - #121212
     - #000000
