@@ -68,3 +68,24 @@
 ## Create Evening Reflection Form page 7
 ![new-evening-reflection-page-7](https://github.com/danielbuva/millio.one/assets/70713396/6ab170f3-2942-448c-b133-18da1ef16805)
 
+## Create Mood Check in Form page 1
+![new-mood-1](https://github.com/danielbuva/millio.one/assets/70713396/648c3462-cafa-4fd1-87c5-ac5109e39796)
+
+## Create Mood Check in Form page 2
+![new-mood-7](https://github.com/danielbuva/millio.one/assets/70713396/b7d11d08-5815-44be-a17d-4f94f986196a)
+
+## Create Mood Check in Form page 3
+![new-mood-2](https://github.com/danielbuva/millio.one/assets/70713396/a2b1f3b3-b055-46bc-b55c-75b0e92d522c)
+
+## Create Mood Check in Form page 4
+![new-mood-3](https://github.com/danielbuva/millio.one/assets/70713396/3f352a38-a0bc-4925-bea9-84aaf8eeecd8)
+
+## Create Mood Check in Form page 5
+![new-mood-4](https://github.com/danielbuva/millio.one/assets/70713396/851d5c1b-3631-4d7b-9c78-c0db9c11a8e6)
+
+## Create Mood Check in Form page 6
+![new-mood-5](https://github.com/danielbuva/millio.one/assets/70713396/a0327c02-c773-441b-9c26-e705a04d1304)
+
+## Create Mood Check in Form page 7
+![new-mood-6](https://github.com/danielbuva/millio.one/assets/70713396/c25991de-ee73-4502-9427-3f692b682257)
+
