@@ -6,6 +6,7 @@
     - #000000
     - #ffffff
     - #707070
+    - #2F2F2F
 
 ## Landing/ onboarding page 1
 ![landing-page-1](https://github.com/danielbuva/millio.one/assets/70713396/e8dbbc6a-4dd8-4fbf-8ea9-e557bf4d97e4)
